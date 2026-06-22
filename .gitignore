@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+.pytest_cache/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.log
+
+data/raw/**
+data/processed/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
