@@ -53,6 +53,11 @@ Projektlauf ist diese Reihenfolge gedacht:
 7. `notebooks/007_weather_group_threshold_review.ipynb`
 8. `notebooks/008_world_football_elo_enrichment.ipynb`
 9. `notebooks/009_first_weather_performance_analysis.ipynb`
+10. `notebooks/010_detail_match_metrics_coverage_review.ipynb`
+11. `notebooks/011_replay_case_match_selection.ipynb`
+12. `notebooks/012_historical_match_replay_minute_builder.ipynb`
+13. `notebooks/013_kafka_spark_historical_match_replay.ipynb`
+14. `notebooks/014_final_documentation_data_flow_and_presentation_outputs.ipynb`
 
 Zusaetzlich enthaelt `notebooks/beispiel_wetter_fussball_analyse.ipynb` eine
 kompakte Beispielanalyse fuer die Praesentation der wichtigsten Ergebnisse.
